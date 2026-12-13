@@ -2623,6 +2623,14 @@
   "misses": 0,
   "name": "Link to Windows"
  },
+ "6445905219": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-13",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "DramaBox - Stream Drama Shorts"
+ },
  "6446901002": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
@@ -2849,8 +2857,8 @@
  },
  "6502453075": {
   "first_free_seen": null,
-  "last_price": 9.99,
-  "last_seen": "2026-11-25",
+  "last_price": 5.99,
+  "last_seen": "2026-12-13",
   "max_price": 9.99,
   "misses": 0,
   "name": "Balatro"
@@ -2870,6 +2878,14 @@
   "max_price": 9.99,
   "misses": 0,
   "name": "OBD Fusion"
+ },
+ "6514312894": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-13",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "FlickReels - AI Story & Drama"
  },
  "6547834967": {
   "first_free_seen": null,
@@ -4078,6 +4094,22 @@
   "max_price": 2.99,
   "misses": 0,
   "name": "Regula: Sleep & HRV for Watch"
+ },
+ "6843782593": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-13",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Bubu Dudu World"
+ },
+ "6844027192": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-13",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "星跃练"
  },
  "686449807": {
   "first_free_seen": null,
