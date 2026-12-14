@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "removed": [
   {
    "name": "Feedly",
@@ -398,16 +398,16 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Snappy Wallet",
-   "url": "https://testflight.apple.com/join/1CyjcBUT",
+   "name": "CoMaps",
+   "url": "https://testflight.apple.com/join/EGSsGRn7",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "crskbr/live-tv",
-   "url": "https://github.com/crskbr/live-tv",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
+   "name": "NodeHub 订阅 · 新加坡地区",
+   "url": "https://crazygeeky.com/sub/sg.yaml",
+   "slug": "node",
+   "reason": "节点通道：NodeHub 文件连续 2 轮不存在"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -422,14 +422,14 @@
    "reason": "跨栏重复，保留在「cfip」栏"
   },
   {
-   "name": "skka3134/TrollStore",
-   "url": "https://github.com/skka3134/TrollStore/releases",
+   "name": "scs0209/app-anatomy",
+   "url": "https://github.com/scs0209/app-anatomy/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "scs0209/app-anatomy",
-   "url": "https://github.com/scs0209/app-anatomy/releases",
+   "name": "skka3134/TrollStore",
+   "url": "https://github.com/skka3134/TrollStore/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -507,7 +507,7 @@
   },
   {
    "name": "Sami-Wali/ryP0",
-   "url": "https://github.com/Sami-Wali/ryP0",
+   "url": "https://github.com/Sami-Wali/ryP0/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -584,5 +584,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-14T14:04:41.467Z"
+ "updatedAt": "2026-12-14T19:36:39.658Z"
 }
