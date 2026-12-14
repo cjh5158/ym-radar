@@ -32,8 +32,8 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Spektra IPTV Player",
-   "url": "https://testflight.apple.com/join/27Ers3Td",
+   "name": "Weibo intl. beta",
+   "url": "https://testflight.apple.com/join/2LslNUOW",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -92,12 +92,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "微信输入法",
-   "url": "https://testflight.apple.com/join/406CXlN8",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "EchoDrop",
    "url": "https://testflight.apple.com/join/42j8T4ns",
    "slug": "apple",
@@ -118,6 +112,12 @@
   {
    "name": "ReadStreak",
    "url": "https://testflight.apple.com/join/5heMqF9p",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "AuditionAlly",
+   "url": "https://testflight.apple.com/join/5wKMdDAQ",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -238,6 +238,12 @@
   {
    "name": "World Clock Time Widget",
    "url": "https://testflight.apple.com/join/8wa9T053",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Chronicle",
+   "url": "https://testflight.apple.com/join/93p77fVF",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -380,12 +386,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Accretion: The Vein",
-   "url": "https://testflight.apple.com/join/Dtc4ZCFu",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Mochi Pack: Packing List",
    "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
@@ -404,34 +404,10 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Plozz Player",
-   "url": "https://testflight.apple.com/join/EKfReNMu",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Documents by Readdle",
-   "url": "https://testflight.apple.com/join/EOPEVoDA",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "StarPlayrX",
-   "url": "https://testflight.apple.com/join/Ecz0xXvf",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "The Thorn Crown: Tower Defense",
-   "url": "https://testflight.apple.com/join/EddzMBp6",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "UniFi Protect",
-   "url": "https://testflight.apple.com/join/EkFJsGvX",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "name": "oscarlosu-lab/oscarlosu-lab",
+   "url": "https://github.com/oscarlosu-lab/oscarlosu-lab/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -614,5 +590,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-13T19:20:22.233Z"
+ "updatedAt": "2026-12-14T01:41:02.615Z"
 }
