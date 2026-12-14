@@ -398,20 +398,14 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "CoMaps",
-   "url": "https://testflight.apple.com/join/EGSsGRn7",
+   "name": "Snappy Wallet",
+   "url": "https://testflight.apple.com/join/1CyjcBUT",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "EARTH 3D | Ultra real planet",
-   "url": "https://apps.apple.com/us/app/earth-3d-ultra-real-planet/id550152297",
-   "slug": "apple",
-   "reason": "苹果栏：限免结束（价格回升）"
-  },
-  {
-   "name": "kozmali/sk-cz-epg",
-   "url": "https://raw.githubusercontent.com/kozmali/sk-cz-iptv/refs/heads/main/sk_cz_iptv.m3u",
+   "name": "crskbr/live-tv",
+   "url": "https://github.com/crskbr/live-tv",
    "slug": "live",
    "reason": "连续 6 次验活不通"
   },
@@ -513,7 +507,7 @@
   },
   {
    "name": "Sami-Wali/ryP0",
-   "url": "https://github.com/Sami-Wali/ryP0/releases",
+   "url": "https://github.com/Sami-Wali/ryP0",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -588,13 +582,7 @@
    "url": "https://github.com/HARSHBHINDER/Angra-iOS-Streaming/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "sadsadsadsadadsa936-tech/candy-call-ios",
-   "url": "https://github.com/sadsadsadsadadsa936-tech/candy-call-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-14T08:22:04.123Z"
+ "updatedAt": "2026-12-14T14:04:41.467Z"
 }
