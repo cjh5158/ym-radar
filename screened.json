@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "removed": [
   {
    "name": "Feedly",
@@ -272,6 +272,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Vik: Podcast Player",
+   "url": "https://testflight.apple.com/join/9uRBnNNj",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Ulysses: Writing App",
    "url": "https://testflight.apple.com/join/A0Dru9VV",
    "slug": "apple",
@@ -386,16 +392,22 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "SimpleRed",
-   "url": "https://testflight.apple.com/join/BUxaT6Xw",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "name": "Justin-QY/QYmusic",
+   "url": "https://github.com/Justin-QY/QYmusic",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "AlexMollard/Ironvellum",
-   "url": "https://github.com/AlexMollard/Ironvellum/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "huyouming57-lab/MusicFree-Plugins-Json-Johnson-Hu",
+   "url": "https://github.com/huyouming57-lab/MusicFree-Plugins-Json-Johnson-Hu",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "bubu629/eth-tv-iptv-m3u8-global-live",
+   "url": "https://github.com/bubu629/eth-tv-iptv-m3u8-global-live",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -572,5 +584,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-15T13:46:19.858Z"
+ "updatedAt": "2026-12-15T19:31:30.557Z"
 }
