@@ -314,8 +314,20 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Mornin: Heavy Sleeper Alarm",
+   "url": "https://testflight.apple.com/join/AmYFvFmE",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Vardum Private Messaging",
    "url": "https://testflight.apple.com/join/Aqay7XH2",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Sumi: Graph-based Outline Note",
+   "url": "https://testflight.apple.com/join/B1sKJk24",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -390,36 +402,6 @@
    "url": "https://testflight.apple.com/join/DdscKm1S",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Mochi Pack: Packing List",
-   "url": "https://testflight.apple.com/join/E5CPuP4X",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Bulletide: Pantry overrun",
-   "url": "https://testflight.apple.com/join/EFmzFhWQ",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "taoHC1997/LegadoSourceTool",
-   "url": "https://github.com/taoHC1997/LegadoSourceTool",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "muqeem72-R/typelab",
-   "url": "https://github.com/muqeem72-R/typelab",
-   "slug": "cfip",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "mixxermannipro/OpenHealth",
-   "url": "https://github.com/mixxermannipro/OpenHealth/releases",
-   "slug": "app",
-   "reason": "连续 6 次验活不通"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -596,5 +578,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-15T01:41:35.924Z"
+ "updatedAt": "2026-12-15T08:00:09.108Z"
 }
