@@ -152,7 +152,7 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Loane – Coach de vie &amp; Journal",
+   "name": "Loane – Coach de vie & Journal",
    "url": "https://testflight.apple.com/join/6Mmry4w4",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
@@ -356,7 +356,7 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Meowtch: Cat Dating &amp; Friends",
+   "name": "Meowtch: Cat Dating & Friends",
    "url": "https://testflight.apple.com/join/Bxv6BpKz",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
@@ -392,21 +392,21 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Justin-QY/QYmusic",
-   "url": "https://github.com/Justin-QY/QYmusic",
+   "name": "MarkWang2021/musicfree-tested-plugins",
+   "url": "https://cloud.taila09cc6.ts.net/musicfree/plugins.json",
    "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "huyouming57-lab/MusicFree-Plugins-Json-Johnson-Hu",
-   "url": "https://github.com/huyouming57-lab/MusicFree-Plugins-Json-Johnson-Hu",
-   "slug": "music",
+   "name": "aniketkolse/FreeStack",
+   "url": "https://freestack.ai.studio",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "bubu629/eth-tv-iptv-m3u8-global-live",
-   "url": "https://github.com/bubu629/eth-tv-iptv-m3u8-global-live",
-   "slug": "live",
+   "name": "sinavm/SVM",
+   "url": "https://github.com/sinavm/SVM",
+   "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -582,7 +582,13 @@
    "url": "https://github.com/HARSHBHINDER/Angra-iOS-Streaming/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "cdnjs/logs",
+   "url": "https://cdnjs.com",
+   "slug": "service",
+   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-15T19:31:30.557Z"
+ "updatedAt": "2026-12-16T01:18:41.667Z"
 }
