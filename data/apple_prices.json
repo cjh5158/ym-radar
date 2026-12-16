@@ -231,6 +231,14 @@
   "misses": 0,
   "name": "Microsoft Teams"
  },
+ "1113736426": {
+  "first_free_seen": null,
+  "last_price": 5.99,
+  "last_seen": "2026-12-16",
+  "max_price": 5.99,
+  "misses": 0,
+  "name": "RollerCoaster Tycoon® Classic"
+ },
  "1115120118": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -3663,6 +3671,14 @@
   "misses": 0,
   "name": "2AM CAM"
  },
+ "6800382207": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-16",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "DFAS myPay"
+ },
  "6800616114": {
   "first_free_seen": null,
   "last_price": 1.99,
@@ -4094,6 +4110,14 @@
   "max_price": 0.99,
   "misses": 0,
   "name": "Fingertip Instruments"
+ },
+ "6833069370": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-16",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "Tactly: AI Reply Keyboard"
  },
  "6833103142": {
   "first_free_seen": null,
@@ -4678,6 +4702,14 @@
   "max_price": 2.99,
   "misses": 0,
   "name": "Five Nights at Freddy's 2"
+ },
+ "949490225": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-16",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Print to Size"
  },
  "951937596": {
   "first_free_seen": null,

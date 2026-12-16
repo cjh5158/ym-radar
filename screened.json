@@ -32,8 +32,8 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Spektra IPTV Player",
-   "url": "https://testflight.apple.com/join/27Ers3Td",
+   "name": "Weibo intl. beta",
+   "url": "https://testflight.apple.com/join/2LslNUOW",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -46,6 +46,12 @@
   {
    "name": "Jira Cloud by Atlassian",
    "url": "https://testflight.apple.com/join/2lm7vHBS",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Angel Live - tvOS",
+   "url": "https://testflight.apple.com/join/2oZuwSHJ",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -368,12 +374,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Facebook",
-   "url": "https://testflight.apple.com/join/C1a3MRG4",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Pal Again",
    "url": "https://testflight.apple.com/join/C3nYXZ7W",
    "slug": "apple",
@@ -390,24 +390,6 @@
    "url": "https://testflight.apple.com/join/CzDQu8Pq",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "MarkWang2021/musicfree-tested-plugins",
-   "url": "https://cloud.taila09cc6.ts.net/musicfree/plugins.json",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "aniketkolse/FreeStack",
-   "url": "https://freestack.ai.studio",
-   "slug": "service",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "sinavm/SVM",
-   "url": "https://github.com/sinavm/SVM",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -590,5 +572,5 @@
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-16T01:18:41.667Z"
+ "updatedAt": "2026-12-16T07:06:52.164Z"
 }
