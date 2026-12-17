@@ -404,18 +404,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Herald TV Companion",
-   "url": "https://testflight.apple.com/join/DkeWfEmM",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "huyan985/HuiTing-MusicFree",
-   "url": "https://github.com/huyan985/HuiTing-MusicFree",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
    "url": "https://bestcf.pages.dev/cfyes/ipv4.txt",
    "slug": "cfip",
@@ -584,5 +572,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-17T01:04:19.669Z"
+ "updatedAt": "2026-12-17T07:06:39.481Z"
 }
