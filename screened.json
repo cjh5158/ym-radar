@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "removed": [
   {
    "name": "Feedly",
@@ -88,6 +88,12 @@
   {
    "name": "Cuterdio - Internet Radio",
    "url": "https://testflight.apple.com/join/3zVoYTjL",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "微信输入法",
+   "url": "https://testflight.apple.com/join/406CXlN8",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -374,28 +380,70 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Facebook",
-   "url": "https://testflight.apple.com/join/C1a3MRG4",
+   "name": "Pal Again",
+   "url": "https://testflight.apple.com/join/C3nYXZ7W",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Han Xin Point Troops",
-   "url": "https://testflight.apple.com/join/3cMe7sUc",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "udontknowho/WatchReader",
-   "url": "https://github.com/udontknowho/WatchReader",
-   "slug": "book",
+   "name": "chenqq2026/Tvbox-public",
+   "url": "https://ghfast.top/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/main/config_all.json",
+   "slug": "video",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "udontknowho/watchdl-sources",
-   "url": "https://github.com/udontknowho/watchdl-sources",
-   "slug": "book",
+   "name": "Trimmy7/tv-config",
+   "url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/vod-all.json",
+   "slug": "video",
    "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "sylvan97/tvbox-hub",
+   "url": "https://ghfast.top/https://raw.githubusercontent.com/sylvan97/tvbox-hub/main/dist/lite.json",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "lishuncai8881/TVBox",
+   "url": "https://ghfast.top/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "henjinniu-taurus/tvbox-zhizi",
+   "url": "https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/zhizi_core.json?v=20261212",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "TianmuTNT/iptv",
+   "url": "https://ghfast.top/raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "joname1/BestCFip",
+   "url": "https://ghfast.top/https://github.com/joname1/BestCFip/blob/main/ipv4.txt",
+   "slug": "cfip",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "free18/v2ray 免费订阅（机场中文网核验页）",
+   "url": "https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt",
+   "slug": "node",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "grimsun/chess-clock",
+   "url": "https://github.com/grimsun/chess-clock/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "tryoutlayr/outlayr",
+   "url": "https://github.com/tryoutlayr/outlayr/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -408,6 +456,12 @@
    "url": "https://bestcf.pages.dev/vps789/top20.txt",
    "slug": "cfip",
    "reason": "跨栏重复，保留在「cfip」栏"
+  },
+  {
+   "name": "bpawnzZ/yatse-ios",
+   "url": "https://github.com/bpawnzZ/yatse-ios/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
    "name": "skka3134/TrollStore",
@@ -506,12 +560,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "bpawnzZ/yatse-ios",
-   "url": "https://github.com/bpawnzZ/yatse-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "Iuricorreia/jarvis-mobile-ios-releases",
    "url": "https://github.com/Iuricorreia/jarvis-mobile-ios-releases/releases",
    "slug": "apple",
@@ -566,5 +614,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-17T12:59:33.823Z"
+ "updatedAt": "2026-12-17T18:52:57.282Z"
 }
