@@ -386,58 +386,16 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "高德地图-高德打车,导航公交地铁出行",
-   "url": "https://testflight.apple.com/join/C9b7GypS",
+   "name": "Lighthouse",
+   "url": "https://testflight.apple.com/join/mdJqr9gy",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Microsoft Authenticator",
-   "url": "https://testflight.apple.com/join/Coqmmppd",
+   "name": "Thaw",
+   "url": "https://testflight.apple.com/join/bT4YfhMc",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "HonorDaily",
-   "url": "https://testflight.apple.com/join/CzDQu8Pq",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "AutoMounter",
-   "url": "https://testflight.apple.com/join/D2t2SGg9",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Buffer: Social Media Manager",
-   "url": "https://testflight.apple.com/join/DOpMcusn",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "sakazxc1400-creator/free-vpn-sub",
-   "url": "https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/data/output/sub.txt",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "jichangx/2026-jichangcha-tuijian",
-   "url": "https://github.com/jichangx/2026-jichangcha-tuijian",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Pr3eve6ti2o/bawa",
-   "url": "https://github.com/Pr3eve6ti2o/bawa/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "ersin-simsek/ErsinPro-Launcher",
-   "url": "https://github.com/ersin-simsek/ErsinPro-Launcher/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -602,5 +560,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-18T18:56:44.703Z"
+ "updatedAt": "2026-12-19T01:03:38.793Z"
 }
