@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "removed": [
   {
    "name": "Feedly",
@@ -380,12 +380,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "高德地图-高德打车,导航公交地铁出行",
-   "url": "https://testflight.apple.com/join/C9b7GypS",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Microsoft Authenticator",
    "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
@@ -404,33 +398,45 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Yeezy Tracker: Drop Alerts",
-   "url": "https://testflight.apple.com/join/2ndj5KQk",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Below",
-   "url": "https://testflight.apple.com/join/AYX6BjDj",
+   "name": "酷狗概念版",
+   "url": "https://testflight.apple.com/join/DdscKm1S",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "CarrierMSG",
-   "url": "https://testflight.apple.com/join/B8Y7WSTa",
+   "name": "Herald TV Companion",
+   "url": "https://testflight.apple.com/join/DkeWfEmM",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "hulupi/shiyin",
-   "url": "https://github.com/hulupi/shiyin",
-   "slug": "video",
+   "name": "Mochi Pack: Packing List",
+   "url": "https://testflight.apple.com/join/E5CPuP4X",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "gyyst/songloft-plugin-lxmusic",
+   "url": "https://github.com/gyyst/songloft-plugin-lxmusic",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "wangjunnihao/legado-sources",
-   "url": "https://cdn.jsdelivr.net/gh/wangjunnihao/legado-sources@main/sources-all-1.json",
-   "slug": "book",
+   "name": "ngt022/sonnets-ios",
+   "url": "https://raw.gitcode.com/maotoumao/MusicFreePlugins/raw/master/plugins.json",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "onlyactions/proxy-scanner",
+   "url": "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/all.txt",
+   "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -596,12 +602,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "RipeStore/ripestore.github.io",
-   "url": "https://github.com/RipeStore/ripestore.github.io/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "ShrubHub-iOS/ShrubLibrary",
    "url": "https://github.com/ShrubHub-iOS/ShrubLibrary/releases",
    "slug": "apple",
@@ -620,5 +620,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-20T12:55:34.141Z"
+ "updatedAt": "2026-12-20T18:58:18.291Z"
 }
