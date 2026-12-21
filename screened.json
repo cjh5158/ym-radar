@@ -374,27 +374,57 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "XYXF159357/AnhePlayer-Mobile-test",
-   "url": "https://github.com/XYXF159357/AnhePlayer-Mobile-test",
+   "name": "Bandvance",
+   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Anagram Dungeon",
+   "url": "https://testflight.apple.com/join/1uJuxZnH",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Hatracker",
+   "url": "https://testflight.apple.com/join/2TX3ZzDm",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Yeezy Tracker: Drop Alerts",
+   "url": "https://testflight.apple.com/join/2ndj5KQk",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Lanternfall: Puzzle Adventure",
+   "url": "https://testflight.apple.com/join/3hjvXDSk",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Pokett",
+   "url": "https://testflight.apple.com/join/5w6HwRgb",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "duoduo61/netease-music-source",
+   "url": "https://raw.githubusercontent.com/duoduo61/netease-music-source/refs/heads/main/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-1.0.0.js",
    "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "chrisaihub/my-lx-music",
-   "url": "https://github.com/chrisaihub/my-lx-music",
-   "slug": "music",
+   "name": "254057007-eng/best-cf-ips-personal",
+   "url": "https://raw.githubusercontent.com/254057007-eng/best-cf-ips-personal/main/best-cf-ipv4.txt",
+   "slug": "cfip",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "hongboxin-code/lx-music-tv-kawarp",
-   "url": "https://github.com/hongboxin-code/lx-music-tv-kawarp",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "qunquanrui-coder/LegadoReader-iOS",
-   "url": "https://github.com/qunquanrui-coder/LegadoReader-iOS",
-   "slug": "book",
+   "name": "Nexuspt753/GitHub-Sub-Scanner",
+   "url": "https://github.com/Nexuspt753/GitHub-Sub-Scanner",
+   "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -410,6 +440,12 @@
    "reason": "跨栏重复，保留在「cfip」栏"
   },
   {
+   "name": "scs0209/app-anatomy",
+   "url": "https://github.com/scs0209/app-anatomy/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
    "name": "skka3134/TrollStore",
    "url": "https://github.com/skka3134/TrollStore/releases",
    "slug": "apple",
@@ -418,12 +454,6 @@
   {
    "name": "bpawnzZ/yatse-ios",
    "url": "https://github.com/bpawnzZ/yatse-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "scs0209/app-anatomy",
-   "url": "https://github.com/scs0209/app-anatomy/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -578,5 +608,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-21T07:25:41.136Z"
+ "updatedAt": "2026-12-21T13:09:18.022Z"
 }
