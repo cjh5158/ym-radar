@@ -380,22 +380,40 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Sippy: Track All Drinks",
-   "url": "https://testflight.apple.com/join/2dkDfq3b",
+   "name": "Microsoft Authenticator",
+   "url": "https://testflight.apple.com/join/Coqmmppd",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Pokett",
+   "url": "https://testflight.apple.com/join/5w6HwRgb",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub",
-   "url": "https://raw.githubusercontent.com/V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub/main/sub.txt",
+   "name": "akuncadangans1tu-beep/iptv-indonesia",
+   "url": "https://github.com/akuncadangans1tu-beep/iptv-indonesia",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "alireza786786/V2RAY-BREACHING-THE-BARRIERS",
+   "url": "https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/normal/mix.txt",
    "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "OgdenThomas/freesub",
-   "url": "https://cdn.jsdelivr.net/gh/OgdenThomas/freesub@main/output/v2ray.txt?v=1795594188",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
+   "name": "plentysoftware/plenty-recipes",
+   "url": "https://github.com/plentysoftware/plenty-recipes/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "plentysoftware/plenty-clock",
+   "url": "https://github.com/plentysoftware/plenty-clock/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -572,5 +590,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-22T07:11:28.790Z"
+ "updatedAt": "2026-12-22T13:06:34.084Z"
 }
