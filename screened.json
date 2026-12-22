@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "removed": [
   {
    "name": "Feedly",
@@ -88,12 +88,6 @@
   {
    "name": "Cuterdio - Internet Radio",
    "url": "https://testflight.apple.com/join/3zVoYTjL",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "微信输入法",
-   "url": "https://testflight.apple.com/join/406CXlN8",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -224,12 +218,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Loopalette",
-   "url": "https://testflight.apple.com/join/8Du8Jr5r",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Signal - Private Messenger",
    "url": "https://testflight.apple.com/join/8FHtd1Jq",
    "slug": "apple",
@@ -256,6 +244,12 @@
   {
    "name": "Chronicle",
    "url": "https://testflight.apple.com/join/93p77fVF",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "PopCin",
+   "url": "https://testflight.apple.com/join/98X2u19n",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -386,32 +380,26 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pokett",
-   "url": "https://testflight.apple.com/join/5w6HwRgb",
+   "name": "HonorDaily",
+   "url": "https://testflight.apple.com/join/CzDQu8Pq",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "akuncadangans1tu-beep/iptv-indonesia",
-   "url": "https://github.com/akuncadangans1tu-beep/iptv-indonesia",
-   "slug": "live",
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "tolsocooperations/free-claude-code",
+   "url": "https://github.com/tolsocooperations/free-claude-code",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "alireza786786/V2RAY-BREACHING-THE-BARRIERS",
-   "url": "https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/normal/mix.txt",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "plentysoftware/plenty-recipes",
-   "url": "https://github.com/plentysoftware/plenty-recipes/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "plentysoftware/plenty-clock",
-   "url": "https://github.com/plentysoftware/plenty-clock/releases",
+   "name": "OwnageByte/ByteWatch",
+   "url": "https://github.com/OwnageByte/ByteWatch/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -426,6 +414,12 @@
    "url": "https://bestcf.pages.dev/vps789/top20.txt",
    "slug": "cfip",
    "reason": "跨栏重复，保留在「cfip」栏"
+  },
+  {
+   "name": "maclub-net/IPAToolKit",
+   "url": "https://github.com/maclub-net/IPAToolKit/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
    "name": "skka3134/TrollStore",
@@ -518,12 +512,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "maclub-net/IPAToolKit",
-   "url": "https://github.com/maclub-net/IPAToolKit/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "Iuricorreia/jarvis-mobile-ios-releases",
    "url": "https://github.com/Iuricorreia/jarvis-mobile-ios-releases/releases",
    "slug": "apple",
@@ -588,7 +576,13 @@
    "url": "https://github.com/moul/pkgman/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "cdnjs/logs",
+   "url": "https://cdnjs.com",
+   "slug": "service",
+   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-22T13:06:34.084Z"
+ "updatedAt": "2026-12-22T18:58:43.994Z"
 }
