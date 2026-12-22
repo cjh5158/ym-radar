@@ -380,15 +380,21 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Microsoft Authenticator",
-   "url": "https://testflight.apple.com/join/Coqmmppd",
+   "name": "Sippy: Track All Drinks",
+   "url": "https://testflight.apple.com/join/2dkDfq3b",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "nuhmanpk/Awesome-Web-Hosting",
-   "url": "https://nuhmanpk.github.io/Awesome-Web-Hosting/",
-   "slug": "service",
+   "name": "V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub",
+   "url": "https://raw.githubusercontent.com/V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub/main/sub.txt",
+   "slug": "node",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "OgdenThomas/freesub",
+   "url": "https://cdn.jsdelivr.net/gh/OgdenThomas/freesub@main/output/v2ray.txt?v=1795594188",
+   "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -564,13 +570,7 @@
    "url": "https://github.com/moul/pkgman/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "cdnjs/logs",
-   "url": "https://cdnjs.com",
-   "slug": "service",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-22T01:06:48.181Z"
+ "updatedAt": "2026-12-22T07:11:28.790Z"
 }
