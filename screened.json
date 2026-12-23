@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "removed": [
   {
    "name": "Feedly",
@@ -392,9 +392,15 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "junhong044/tvbox-ysc-config",
-   "url": "https://6296.kstore.vip/facat.json",
-   "slug": "video",
+   "name": "OneForAllHub/free-llm-apis-live",
+   "url": "https://oneforallhub.github.io/free-llm-apis-live/",
+   "slug": "ai",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "OneForAllHub/free-for-devs-live",
+   "url": "https://oneforallhub.github.io/free-for-devs-live/",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -482,12 +488,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "momsbisburi/maldivescinema-ios",
-   "url": "https://github.com/momsbisburi/maldivescinema-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "smartmaster35rus-dev/Apple-Apps",
    "url": "https://github.com/smartmaster35rus-dev/Apple-Apps/releases",
    "slug": "apple",
@@ -566,5 +566,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-23T13:09:09.195Z"
+ "updatedAt": "2026-12-23T19:01:49.156Z"
 }
