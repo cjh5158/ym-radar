@@ -392,15 +392,27 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Lanternfall: Puzzle Adventure",
-   "url": "https://testflight.apple.com/join/3hjvXDSk",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Bandvance",
+   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "wyglaf01/WygTV-AndroidTV",
-   "url": "https://github.com/wyglaf01/WygTV-AndroidTV",
-   "slug": "live",
+   "name": "Anagram Dungeon",
+   "url": "https://testflight.apple.com/join/1uJuxZnH",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Tereseus/PAN",
+   "url": "https://github.com/Tereseus/PAN/releases",
+   "slug": "app",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -572,5 +584,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-23T01:03:40.947Z"
+ "updatedAt": "2026-12-23T07:12:01.110Z"
 }
