@@ -3919,6 +3919,14 @@
   "misses": 0,
   "name": "EpicenterDSP Player"
  },
+ "6787114414": {
+  "first_free_seen": null,
+  "last_price": 6.99,
+  "last_seen": "2026-12-24",
+  "max_price": 6.99,
+  "misses": 0,
+  "name": "Titanium Court"
+ },
  "6788134172": {
   "first_free_seen": null,
   "last_price": 6.99,
@@ -4286,6 +4294,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Google Antigravity"
+ },
+ "6826134864": {
+  "first_free_seen": null,
+  "last_price": 4.99,
+  "last_seen": "2026-12-24",
+  "max_price": 4.99,
+  "misses": 0,
+  "name": "Celestial Decends"
  },
  "6826192828": {
   "first_free_seen": null,
