@@ -392,6 +392,24 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "ngt022/sonnets-ios",
+   "url": "https://raw.gitcode.com/maotoumao/MusicFreePlugins/raw/master/plugins.json",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "F0rc3Run/F0rc3Run",
+   "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/proxies.txt",
+   "slug": "node",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "mahdyaralipor/v2all",
+   "url": "https://raw.githubusercontent.com/mahdyaralipor/v2all/main/real_sub.txt",
+   "slug": "node",
+   "reason": "连续 6 次验活不通"
+  },
+  {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
    "url": "https://bestcf.pages.dev/cfyes/ipv4.txt",
    "slug": "cfip",
@@ -488,12 +506,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "muchkurisrivardhan/MusicSearch",
-   "url": "https://github.com/muchkurisrivardhan/MusicSearch/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "Iuricorreia/jarvis-mobile-ios-releases",
    "url": "https://github.com/Iuricorreia/jarvis-mobile-ios-releases/releases",
    "slug": "apple",
@@ -554,5 +566,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-24T01:02:09.041Z"
+ "updatedAt": "2026-12-24T07:10:47.388Z"
 }
