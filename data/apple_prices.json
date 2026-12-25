@@ -367,6 +367,14 @@
   "misses": 0,
   "name": "Frameo"
  },
+ "1181633163": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-25",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "NORAD Tracks Santa Claus"
+ },
  "1182474649": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -1038,6 +1046,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "CapCut: Video & Photo Editor"
+ },
+ "1504496868": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-25",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "tonies"
  },
  "1504952058": {
   "first_free_seen": null,
@@ -5206,6 +5222,14 @@
   "max_price": 2.99,
   "misses": 0,
   "name": "Five Nights at Freddy's 2"
+ },
+ "944011620": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-25",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Amazon Alexa"
  },
  "949490225": {
   "first_free_seen": null,
