@@ -386,44 +386,44 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Folio Money",
-   "url": "https://testflight.apple.com/join/4be89t1Q",
+   "name": "Microsoft Authenticator",
+   "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bloop.email",
-   "url": "https://testflight.apple.com/join/4wAKYnNp",
+   "name": "HonorDaily",
+   "url": "https://testflight.apple.com/join/CzDQu8Pq",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Urbit Aero",
-   "url": "https://testflight.apple.com/join/5yaneksC",
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Nathan Run",
-   "url": "https://testflight.apple.com/join/ACgt1Jnt",
+   "name": "Just Smaller: Image Compressor",
+   "url": "https://testflight.apple.com/join/DCrvvcbG",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Yarn+duo",
-   "url": "https://testflight.apple.com/join/CB7Tczm3",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Kosthi/ipatool-rs",
-   "url": "https://github.com/Kosthi/ipatool-rs/releases",
-   "slug": "apple",
-   "reason": "连续 3 次验活不通"
+   "name": "onersaygin/nedra-tv-releases",
+   "url": "https://github.com/onersaygin/nedra-tv-releases",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "bgm6335/Stark-Hub-Forge",
-   "url": "https://bgm6335.github.io/Stark-Hub-Forge/",
+   "name": "gsel001/one-meal-forward",
+   "url": "https://gsel001.github.io/one-meal-forward/",
    "slug": "service",
    "reason": "连续 6 次验活不通"
   },
@@ -578,5 +578,5 @@
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-26T01:03:32.240Z"
+ "updatedAt": "2026-12-26T06:59:06.623Z"
 }
