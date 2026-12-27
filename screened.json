@@ -392,15 +392,9 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Theeht-et/legado-tidy-tool",
-   "url": "https://github.com/Theeht-et/legado-tidy-tool",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "meishero/cf-bestip",
-   "url": "https://github.com/meishero/cf-bestip",
-   "slug": "cfip",
+   "name": "notfakelucas/Iptv-Brasil-2026",
+   "url": "https://github.com/notfakelucas/Iptv-Brasil-2026",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -418,6 +412,12 @@
   {
    "name": "skka3134/TrollStore",
    "url": "https://github.com/skka3134/TrollStore/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "lgg/awesome-ios-sideloading",
+   "url": "https://github.com/lgg/awesome-ios-sideloading/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -454,12 +454,6 @@
   {
    "name": "lan741/horizon-ios",
    "url": "https://github.com/lan741/horizon-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "lgg/awesome-ios-sideloading",
-   "url": "https://github.com/lgg/awesome-ios-sideloading/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -542,5 +536,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-27T01:02:24.610Z"
+ "updatedAt": "2026-12-27T07:02:07.448Z"
 }
