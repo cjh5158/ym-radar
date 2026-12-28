@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "removed": [
   {
    "name": "Feedly",
@@ -86,12 +86,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Microsoft Excel",
-   "url": "https://testflight.apple.com/join/3lIiz1eZ",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Proton VPN: Fast & Secure",
    "url": "https://testflight.apple.com/join/3yl2MSbw",
    "slug": "apple",
@@ -100,6 +94,12 @@
   {
    "name": "Cuterdio - Internet Radio",
    "url": "https://testflight.apple.com/join/3zVoYTjL",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "微信输入法",
+   "url": "https://testflight.apple.com/join/406CXlN8",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -118,6 +118,12 @@
   {
    "name": "AmazFaces",
    "url": "https://testflight.apple.com/join/4hBEKHHg",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "微信读书",
+   "url": "https://testflight.apple.com/join/5MWjLpYl",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -160,12 +166,6 @@
   {
    "name": "PDF Viewer Pro by PSPDFKit",
    "url": "https://testflight.apple.com/join/6IMUtZ8n",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Loane – Coach de vie & Journal",
-   "url": "https://testflight.apple.com/join/6Mmry4w4",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -494,12 +494,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "Iuricorreia/jarvis-mobile-ios-releases",
-   "url": "https://github.com/Iuricorreia/jarvis-mobile-ios-releases/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "gablilli/chocomilkyX",
    "url": "https://github.com/gablilli/chocomilkyX/releases",
    "slug": "apple",
@@ -530,5 +524,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-28T13:08:59.537Z"
+ "updatedAt": "2026-12-28T18:59:43.871Z"
 }
