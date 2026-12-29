@@ -2063,6 +2063,14 @@
   "misses": 0,
   "name": "携程旅行-订酒店机票火车票"
  },
+ "380200364": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-29",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "MyTSA"
+ },
  "382201985": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -3975,6 +3983,14 @@
   "misses": 0,
   "name": "云徒步-赛博穿越鳌太线"
  },
+ "6757905722": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-29",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "MyTSA PreCheck ID"
+ },
  "6758328352": {
   "first_free_seen": null,
   "last_price": 4.19,
@@ -4816,9 +4832,9 @@
   "name": "手机警报器Pro"
  },
  "6831618502": {
-  "first_free_seen": null,
-  "last_price": 0.69,
-  "last_seen": "2026-12-23",
+  "first_free_seen": "2026-12-29",
+  "last_price": 0.0,
+  "last_seen": "2026-12-29",
   "max_price": 0.69,
   "misses": 0,
   "name": "Pretend Piano: Air Instruments"

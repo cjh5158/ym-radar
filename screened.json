@@ -398,15 +398,9 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "huime180/4k_anime",
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huime180/4k_anime/main/config/4k_anime_with_fty.json",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "dpacecca/DPTV-Server",
-   "url": "https://github.com/dpacecca/DPTV-Server",
-   "slug": "live",
+   "name": "CFYes 优选 IP 接口（090227）",
+   "url": "https://addressesapi.090227.xyz/CloudFlareYes",
+   "slug": "cfip",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -428,6 +422,12 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
+   "name": "lgg/awesome-ios-sideloading",
+   "url": "https://github.com/lgg/awesome-ios-sideloading/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
    "name": "scs0209/app-anatomy",
    "url": "https://github.com/scs0209/app-anatomy/releases",
    "slug": "apple",
@@ -436,12 +436,6 @@
   {
    "name": "illixion/Apparition",
    "url": "https://github.com/illixion/Apparition/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "lgg/awesome-ios-sideloading",
-   "url": "https://github.com/lgg/awesome-ios-sideloading/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -536,5 +530,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-29T01:30:58.319Z"
+ "updatedAt": "2026-12-29T07:26:56.450Z"
 }
