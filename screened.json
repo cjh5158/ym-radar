@@ -452,15 +452,27 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "FSDDash",
-   "url": "https://testflight.apple.com/join/14Wk4wF8",
+   "name": "Cheatsheet",
+   "url": "https://testflight.apple.com/join/E7AnyPlA",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "liudubin/melody-hub",
-   "url": "https://github.com/liudubin/melody-hub",
-   "slug": "music",
+   "name": "Pretend Piano: Air Instruments",
+   "url": "https://apps.apple.com/us/app/pretend-piano-air-instruments/id6831618502?uo=4",
+   "slug": "apple",
+   "reason": "苹果栏：限免结束（价格回升）"
+  },
+  {
+   "name": "hotren1977/book-source-editor",
+   "url": "https://github.com/hotren1977/book-source-editor",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "jmbozo/iptv-lista",
+   "url": "https://jmbozo.github.io/iptv-lista/lista.m3u",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -596,5 +608,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2026-12-29T19:01:49.915Z"
+ "updatedAt": "2026-12-30T01:01:06.411Z"
 }

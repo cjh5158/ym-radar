@@ -3583,6 +3583,14 @@
   "misses": 0,
   "name": "(Not Boring) Camera"
  },
+ "6738302171": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-30",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "e-Halsangandn"
+ },
  "6738342400": {
   "first_free_seen": null,
   "last_price": 2.99,
@@ -4849,7 +4857,7 @@
  },
  "6831618502": {
   "first_free_seen": "2026-12-29",
-  "last_price": 0.0,
+  "last_price": 0.69,
   "last_seen": "2026-12-30",
   "max_price": 0.69,
   "misses": 0,
