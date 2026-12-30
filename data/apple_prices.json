@@ -2383,6 +2383,14 @@
   "misses": 0,
   "name": "FL Studio Mobile"
  },
+ "435871950": {
+  "first_free_seen": null,
+  "last_price": 4.99,
+  "last_seen": "2026-12-30",
+  "max_price": 4.99,
+  "misses": 0,
+  "name": "HappyCow - Vegan Food Near You"
+ },
  "436491861": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -3073,7 +3081,7 @@
  },
  "598581396": {
   "first_free_seen": null,
-  "last_price": 0.99,
+  "last_price": 1.99,
   "last_seen": "2026-12-30",
   "max_price": 1.99,
   "misses": 0,
