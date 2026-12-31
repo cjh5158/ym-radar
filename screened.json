@@ -446,21 +446,15 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Buffer: Social Media Manager",
-   "url": "https://testflight.apple.com/join/DOpMcusn",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "name": "FEI352/legado-server-rs",
+   "url": "https://github.com/FEI352/legado-server-rs",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "carlosramosdomiciano/jarvis-apps",
-   "url": "https://github.com/carlosramosdomiciano/jarvis-apps/releases",
-   "slug": "apple",
-   "reason": "连续 3 次验活不通"
-  },
-  {
-   "name": "langyouge/langyouyuming",
-   "url": "http://kwjdyf.com",
-   "slug": "domain",
+   "name": "kennethtran91/m3u-hub",
+   "url": "https://github.com/kennethtran91/m3u-hub",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -590,5 +584,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2026-12-30T18:59:53.832Z"
+ "updatedAt": "2026-12-31T00:59:45.222Z"
 }

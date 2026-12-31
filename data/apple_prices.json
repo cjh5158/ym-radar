@@ -615,6 +615,14 @@
   "misses": 0,
   "name": "Microsoft Edge"
  },
+ "1289057196": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-31",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "SCRL: Photo Collage Maker"
+ },
  "1291427111": {
   "first_free_seen": null,
   "last_price": 6.99,
@@ -2887,6 +2895,14 @@
   "misses": 0,
   "name": "Google Chrome"
  },
+ "540518599": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-31",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Wendy’s"
+ },
  "544007664": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -5070,6 +5086,14 @@
   "max_price": 0.99,
   "misses": 0,
   "name": "Pulsie"
+ },
+ "6838600152": {
+  "first_free_seen": null,
+  "last_price": 4.99,
+  "last_seen": "2026-12-31",
+  "max_price": 4.99,
+  "misses": 0,
+  "name": "Super 808 Drums - Drum Machine"
  },
  "6838634255": {
   "first_free_seen": null,
