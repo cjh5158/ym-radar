@@ -416,45 +416,27 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pal Again",
-   "url": "https://testflight.apple.com/join/C3nYXZ7W",
+   "name": "Wingspan: The Board Game",
+   "url": "https://apps.apple.com/us/app/wingspan-the-board-game/id1459520638?uo=4",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：降价结束（价格回到原价）"
   },
   {
-   "name": "Microsoft Authenticator",
-   "url": "https://testflight.apple.com/join/Coqmmppd",
+   "name": "The Past Within",
+   "url": "https://apps.apple.com/us/app/the-past-within/id1642601792?uo=4",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：降价结束（价格回到原价）"
   },
   {
-   "name": "HonorDaily",
-   "url": "https://testflight.apple.com/join/CzDQu8Pq",
+   "name": "Servant of the Lake",
+   "url": "https://apps.apple.com/us/app/servant-of-the-lake/id6748751735?uo=4",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：降价结束（价格回到原价）"
   },
   {
-   "name": "AutoMounter",
-   "url": "https://testflight.apple.com/join/D2t2SGg9",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Just Smaller: Image Compressor",
-   "url": "https://testflight.apple.com/join/DCrvvcbG",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "FEI352/legado-server-rs",
-   "url": "https://github.com/FEI352/legado-server-rs",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "kennethtran91/m3u-hub",
-   "url": "https://github.com/kennethtran91/m3u-hub",
-   "slug": "live",
+   "name": "rafayshhh/calculator",
+   "url": "https://github.com/rafayshhh/calculator/releases",
+   "slug": "app",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -584,5 +566,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2026-12-31T00:59:45.222Z"
+ "updatedAt": "2026-12-31T07:13:43.876Z"
 }
