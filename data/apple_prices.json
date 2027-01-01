@@ -2063,6 +2063,14 @@
   "misses": 0,
   "name": "Venmo"
  },
+ "355833469": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2027-01-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Goodreads: Book Tracker & More"
+ },
  "357404131": {
   "first_free_seen": null,
   "last_price": 2.99,
