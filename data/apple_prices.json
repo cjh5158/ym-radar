@@ -2335,6 +2335,14 @@
   "misses": 0,
   "name": "WeChat"
  },
+ "416023011": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2027-01-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "My Verizon"
+ },
  "416048305": {
   "first_free_seen": null,
   "last_price": 0.0,
