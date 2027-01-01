@@ -1407,6 +1407,14 @@
   "misses": 0,
   "name": "Papa's Mocharia To Go!"
  },
+ "1556928106": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2027-01-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Posh – Create & Find Events"
+ },
  "1558240027": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -2055,6 +2063,14 @@
   "misses": 0,
   "name": "Venmo"
  },
+ "357404131": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2027-01-01",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Slow Shutter Cam"
+ },
  "357421934": {
   "first_free_seen": null,
   "last_price": 5.99,
@@ -2702,6 +2718,14 @@
   "max_price": 34.99,
   "misses": 0,
   "name": "PDG PROmote 2027+"
+ },
+ "487922291": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2027-01-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Eventbrite"
  },
  "488818252": {
   "first_free_seen": null,
@@ -3807,6 +3831,14 @@
   "misses": 0,
   "name": "DealSeek: Coupons & Discounts"
  },
+ "6745781406": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2027-01-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "ReelMe: AI Photo & Video"
+ },
  "6746049430": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -4510,6 +4542,14 @@
   "max_price": 9.99,
   "misses": 0,
   "name": "Booster Pack Heroes"
+ },
+ "6801609003": {
+  "first_free_seen": null,
+  "last_price": 4.99,
+  "last_seen": "2027-01-01",
+  "max_price": 4.99,
+  "misses": 0,
+  "name": "Submission Saga"
  },
  "6803276000": {
   "first_free_seen": null,
@@ -5399,6 +5439,22 @@
   "misses": 0,
   "name": "Dial Studio: SciFi Watch Faces"
  },
+ "6852348881": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2027-01-01",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Dirt Town!"
+ },
+ "6853719777": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2027-01-01",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "BlattBaseball"
+ },
  "686449807": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -5662,6 +5718,14 @@
   "max_price": 6.99,
   "misses": 0,
   "name": "FORScan Lite - for Ford, Mazda"
+ },
+ "892542000": {
+  "first_free_seen": null,
+  "last_price": 5.99,
+  "last_seen": "2027-01-01",
+  "max_price": 5.99,
+  "misses": 0,
+  "name": "Board Game Stats"
  },
  "897446215": {
   "first_free_seen": null,
