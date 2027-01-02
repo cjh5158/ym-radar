@@ -446,18 +446,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "xiaotian112233/iptv-m3u",
-   "url": "https://raw.githubusercontent.com/xiaotian112233/iptv-m3u/main/live.m3u",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Caplet1989/Brokies-AI-Foundry",
-   "url": "https://caplet1989.github.io/Brokies-AI-Foundry/",
-   "slug": "service",
-   "reason": "连续 6 次验活不通"
-  },
-  {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
    "url": "https://bestcf.pages.dev/cfyes/ipv4.txt",
    "slug": "cfip",
@@ -470,6 +458,12 @@
    "reason": "跨栏重复，保留在「cfip」栏"
   },
   {
+   "name": "skka3134/TrollStore",
+   "url": "https://github.com/skka3134/TrollStore/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
    "name": "ShrubHub-iOS/ShrubLibrary",
    "url": "https://github.com/ShrubHub-iOS/ShrubLibrary/releases",
    "slug": "apple",
@@ -478,12 +472,6 @@
   {
    "name": "lan741/horizon-ios",
    "url": "https://github.com/lan741/horizon-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "skka3134/TrollStore",
-   "url": "https://github.com/skka3134/TrollStore/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -584,5 +572,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2027-01-01T18:54:17.835Z"
+ "updatedAt": "2027-01-02T01:01:04.712Z"
 }
